@@ -1,0 +1,57 @@
+# Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+.packages
+/build/
+.gradle/
+.idea/libraries/
+.vscode/
+.DS_Store
+Thumbs.db
+*.iml
+*.ipr
+*.iws
+/android/.gradle
+/android/captures
+/android/build
+/android/app/build
+/android/app/.externalNativeBuild
+/android/app/src/main/assets/flutter_assets
+/ios/.symlinks
+/ios/Flutter/.last_build_id
+/ios/Flutter/App.framework
+/ios/Flutter/Flutter.framework
+/ios/Flutter/flutter_assets
+/ios/Pods/
+/ios/Runner/Generated.xcconfig
+/macos/Flutter/Generated.xcconfig
+/web/flutter_service_worker.js
+/web/index.html
+/web/main.dart.js
+/web/manifest.json
+/web/icons/
+/web/flutter_bootstrap.js
+/web/assets/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.txt
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Other
+*.iml
+*.ipr
+*.iws
